@@ -1,0 +1,8 @@
+[flake8]
+max-line-length = 200
+ignore = E722, W503
+extend-ignore = E203
+; count = True
+; max-complexity = 5
+; hang_closing = True
+; statistics = True

@@ -1,0 +1,8 @@
+EXCEPTION_GENERIC_ERROR = 'Something went wrong'
+EXCEPTION_USERNAME_PASSWORD_INVALID = 'Invalid username or password'
+EXCEPTION_INTERNAL_SERVER_ERROR = 'Internal server error'
+EXCEPTION_PERMISSION_DOESNT_EXIST = 'Permission does not exist'
+EXCEPTION_TOKEN_INVALID = 'Invalid token'
+EXCEPTION_ACCOUNT_INACTIVE = 'Account is inactive'
+EXCEPTION_ACCOUNT_RESTRICTED = 'Account is restricted'
+EXCEPTION_USER_NOT_FOUND = 'User not found'

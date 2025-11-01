@@ -1,0 +1,6 @@
+bson
+fastapi[standard]
+loguru
+orjson
+python-dotenv
+python-jose

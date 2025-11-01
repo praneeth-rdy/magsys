@@ -1,0 +1,24 @@
+{
+    "200": {
+      "description": "Success",
+      "content": {
+        "application/json": {
+          "example": {
+            "data": [],
+            "status": "SUCCESS"
+          }
+        }
+      }
+    },
+    "500": {
+      "description": "Internal Server Error",
+      "content": {
+        "application/json": {
+          "example": {
+            "message": "An unexpected error occurred",
+            "status": "FAIL"
+          }
+        }
+      }
+    }
+  }
